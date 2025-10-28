@@ -1,7 +1,5 @@
 ## Hi there 👋
 
-<!--
-**JaiSanthosh66/JaiSanthosh66** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
@@ -14,3 +12,15 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+## 💻 Competitive Programming
+
+### LeetCode Progress
+
+![LeetCode Stats](https://leetcode.card.workers.dev/?username=ML77ts53vF&theme=dark&font=baloo)
+
+*📊 My Coding Journey:*
+- Solving problems daily
+- Improving algorithm skills
+- Preparing for technical interviews
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/ML77ts53vF/)
